@@ -5,7 +5,7 @@ showAsResourcePack=false
 
 [[mods]]
 modId="tectonic_mountains"
-version="2.14.23"
+version="2.14.24"
 displayName="Tectonic Mountains"
 authors="QuantumDuality"
 description='''
@@ -45,6 +45,6 @@ side="BOTH"
 [[dependencies.tectonic_mountains]]
 modId="lithostitched"
 type="required"
-versionRange="[1.5.7,1.6)"
+versionRange="[1.5.7,1.6),[1.8.1]"
 ordering="AFTER"
 side="BOTH"
